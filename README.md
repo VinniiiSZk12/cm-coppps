@@ -24,3 +24,7 @@ cargo run
 - `assets/`: recursos visuais próprios/selecionados para a implementação.
 
 A interface inicial usa resolução lógica de 1600 × 739 e renderer software como base de compatibilidade.
+
+## Validação
+
+O workflow GitHub Actions compila o executável Windows em modo release a cada alteração no código da aplicação.
