@@ -1,30 +1,25 @@
-// Palette extracted from FirstFloor.ModernUI/Assets/ModernUI.Default.xaml
-// and AcManager.Controls/Assets/ModernUI.AcTheme.xaml on the main branch.
-// The red accent is the project override requested for this recreation;
-// the original ModernUI default accent is #1BA1E2 and can be user-customized.
-
+// CM dark palette traced to ModernUI.Default.xaml and ModernUI.AcTheme.xaml.
 export global Theme {
-    // Window and workspace
     out property <color> windowBackground: #252526;
-    out property <color> workspaceBackground: #252526;
+    out property <color> contentBackground: #060606;
     out property <color> panelBackground: #333333;
     out property <color> panelHover: #3E3E42;
-
-    // Text hierarchy
+    out property <color> border: #333333;
+    out property <color> separator: #3E3E42;
     out property <color> textActive: #FFFFFF;
     out property <color> textNormal: #C1C1C1;
-    out property <color> textInactive: #717171;
-    out property <color> textMuted: #515151;
-    out property <color> textHover: #919191;
-
-    // Borders and separators
-    out property <color> border: #333333;
-    out property <color> borderSubtle: #3E3E42;
-
-    // Project accent override
+    out property <color> textReadOnly: #717171;
+    out property <color> textDisabled: #515151;
+    out property <color> menuText: #515151;
+    out property <color> menuTextHover: #919191;
+    out property <color> menuTextSelected: #FFFFFF;
+    out property <color> menuTextDisabled: #3E3E42;
+    out property <color> subMenuText: #717171;
+    out property <color> subMenuTextHover: #515151;
+    out property <color> subMenuTextSelected: #FFFFFF;
+    // Requested launcher accent override; upstream default is #1BA1E2.
     out property <color> accent: #A20025;
-
-    // The original CM theme defines GoColor as GreenYellow.
+    // Assetto Corsa overrides GoColor with GreenYellow.
     out property <color> goColor: #ADFF2F;
     out property <color> goBackground: #333333;
 }

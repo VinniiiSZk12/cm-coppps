@@ -4,263 +4,63 @@ export component AppWindow inherits Window {
     title: "Content Manager";
     width: 1600px;
     height: 739px;
+    min-width: 1600px;
+    max-width: 1600px;
+    min-height: 739px;
+    max-height: 739px;
     no-frame: true;
     background: Theme.windowBackground;
 
-    // Header: primary categories on the left.
+    // Title links: the ModernWindow template docks these at the top-right.
     Rectangle {
-        x: 0px;
-        y: 0px;
-        width: 1600px;
-        height: 112px;
+        x: 0px; y: 0px; width: 1600px; height: 36px;
         background: Theme.windowBackground;
 
-        Text {
-            x: 34px;
-            y: 13px;
-            width: 112px;
-            height: 43px;
-            text: "single";
-            color: Theme.textActive;
-            font-family: "Segoe UI Light";
-            font-size: 31px;
-            font-weight: 300;
-            vertical-alignment: center;
-        }
-
-        Text {
-            x: 154px;
-            y: 13px;
-            width: 157px;
-            height: 43px;
-            text: "challenges";
-            color: Theme.textNormal;
-            font-family: "Segoe UI Light";
-            font-size: 31px;
-            font-weight: 300;
-            vertical-alignment: center;
-        }
-
-        Text {
-            x: 320px;
-            y: 13px;
-            width: 72px;
-            height: 43px;
-            text: "live";
-            color: Theme.textNormal;
-            font-family: "Segoe UI Light";
-            font-size: 31px;
-            font-weight: 300;
-            vertical-alignment: center;
-        }
-
-        Text {
-            x: 405px;
-            y: 13px;
-            width: 103px;
-            height: 43px;
-            text: "online";
-            color: Theme.textNormal;
-            font-family: "Segoe UI Light";
-            font-size: 31px;
-            font-weight: 300;
-            vertical-alignment: center;
-        }
-
-        // Quick Drive sub-navigation.
-        Text {
-            x: 36px;
-            y: 72px;
-            width: 70px;
-            height: 22px;
-            text: "QUICK";
-            color: Theme.accent;
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 1px;
-            vertical-alignment: center;
-        }
-
-        Text {
-            x: 119px;
-            y: 72px;
-            width: 75px;
-            height: 22px;
-            text: "CAREER";
-            color: Theme.textInactive;
-            font-size: 12px;
-            font-weight: 600;
-            letter-spacing: 1px;
-            vertical-alignment: center;
-        }
-
-        Text {
-            x: 207px;
-            y: 72px;
-            width: 150px;
-            height: 22px;
-            text: "CHAMPIONSHIPS";
-            color: Theme.textInactive;
-            font-size: 12px;
-            font-weight: 600;
-            letter-spacing: 1px;
-            vertical-alignment: center;
-        }
-
-        Rectangle {
-            x: 34px;
-            y: 105px;
-            width: 55px;
-            height: 2px;
-            background: Theme.accent;
-        }
-
-        // Main navigation on the upper-right side.
-        Text {
-            x: 690px;
-            y: 32px;
-            width: 65px;
-            height: 24px;
-            text: "DRIVE";
-            color: Theme.textActive;
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 1px;
-            horizontal-alignment: center;
-            vertical-alignment: center;
-        }
-
-        Text {
-            x: 774px;
-            y: 32px;
-            width: 100px;
-            height: 24px;
-            text: "LAP TIMES";
-            color: Theme.textInactive;
-            font-size: 12px;
-            font-weight: 600;
-            letter-spacing: 1px;
-            horizontal-alignment: center;
-            vertical-alignment: center;
-        }
-
-        Text {
-            x: 893px;
-            y: 32px;
-            width: 82px;
-            height: 24px;
-            text: "RESULTS";
-            color: Theme.textInactive;
-            font-size: 12px;
-            font-weight: 600;
-            letter-spacing: 1px;
-            horizontal-alignment: center;
-            vertical-alignment: center;
-        }
-
-        Text {
-            x: 992px;
-            y: 32px;
-            width: 70px;
-            height: 24px;
-            text: "MEDIA";
-            color: Theme.textInactive;
-            font-size: 12px;
-            font-weight: 600;
-            letter-spacing: 1px;
-            horizontal-alignment: center;
-            vertical-alignment: center;
-        }
-
-        Text {
-            x: 1078px;
-            y: 32px;
-            width: 82px;
-            height: 24px;
-            text: "CONTENT";
-            color: Theme.textInactive;
-            font-size: 12px;
-            font-weight: 600;
-            letter-spacing: 1px;
-            horizontal-alignment: center;
-            vertical-alignment: center;
-        }
-
-        Text {
-            x: 1177px;
-            y: 32px;
-            width: 91px;
-            height: 24px;
-            text: "SETTINGS";
-            color: Theme.textInactive;
-            font-size: 12px;
-            font-weight: 600;
-            letter-spacing: 1px;
-            horizontal-alignment: center;
-            vertical-alignment: center;
-        }
-
-        Text {
-            x: 1285px;
-            y: 32px;
-            width: 70px;
-            height: 24px;
-            text: "ABOUT";
-            color: Theme.textInactive;
-            font-size: 12px;
-            font-weight: 600;
-            letter-spacing: 1px;
-            horizontal-alignment: center;
-            vertical-alignment: center;
-        }
+        Text { x: 884px; y: 0px; width: 65px; height: 36px; text: "DRIVE"; color: Theme.menuTextSelected; font-family: "Segoe UI"; font-size: 12px; font-weight: 700; letter-spacing: 0.5px; horizontal-alignment: center; vertical-alignment: center; }
+        Text { x: 961px; y: 0px; width: 80px; height: 36px; text: "LAP TIMES"; color: Theme.menuText; font-family: "Segoe UI"; font-size: 12px; font-weight: 600; letter-spacing: 0.3px; horizontal-alignment: center; vertical-alignment: center; }
+        Text { x: 1053px; y: 0px; width: 70px; height: 36px; text: "RESULTS"; color: Theme.menuText; font-family: "Segoe UI"; font-size: 12px; font-weight: 600; letter-spacing: 0.3px; horizontal-alignment: center; vertical-alignment: center; }
+        Text { x: 1135px; y: 0px; width: 55px; height: 36px; text: "MEDIA"; color: Theme.menuText; font-family: "Segoe UI"; font-size: 12px; font-weight: 600; letter-spacing: 0.3px; horizontal-alignment: center; vertical-alignment: center; }
+        Text { x: 1202px; y: 0px; width: 75px; height: 36px; text: "CONTENT"; color: Theme.menuText; font-family: "Segoe UI"; font-size: 12px; font-weight: 600; letter-spacing: 0.3px; horizontal-alignment: center; vertical-alignment: center; }
+        Text { x: 1289px; y: 0px; width: 80px; height: 36px; text: "SETTINGS"; color: Theme.menuText; font-family: "Segoe UI"; font-size: 12px; font-weight: 600; letter-spacing: 0.3px; horizontal-alignment: center; vertical-alignment: center; }
+        Text { x: 1381px; y: 0px; width: 60px; height: 36px; text: "ABOUT"; color: Theme.menuText; font-family: "Segoe UI"; font-size: 12px; font-weight: 600; letter-spacing: 0.3px; horizontal-alignment: center; vertical-alignment: center; }
     }
 
-    // Empty Quick Drive workspace. Internal panels are intentionally deferred.
+    // ModernMenu primary row: 40px high, 23px Segoe UI UltraLight.
     Rectangle {
-        x: 0px;
-        y: 112px;
-        width: 1600px;
-        height: 563px;
-        background: Theme.workspaceBackground;
-    }
-
-    // Bottom action strip with a visual-only Go button.
-    Rectangle {
-        x: 0px;
-        y: 675px;
-        width: 1600px;
-        height: 64px;
+        x: 0px; y: 36px; width: 1600px; height: 40px;
         background: Theme.windowBackground;
 
-        Rectangle {
-            x: 0px;
-            y: 0px;
-            width: 1600px;
-            height: 1px;
-            background: Theme.borderSubtle;
-        }
+        Text { x: 20px; y: 0px; width: 76px; height: 40px; text: "single"; color: Theme.menuTextSelected; font-family: "Segoe UI"; font-size: 23px; font-weight: 200; vertical-alignment: center; }
+        Text { x: 105px; y: 0px; width: 137px; height: 40px; text: "challenges"; color: Theme.menuText; font-family: "Segoe UI"; font-size: 23px; font-weight: 200; vertical-alignment: center; }
+        Text { x: 250px; y: 0px; width: 55px; height: 40px; text: "live"; color: Theme.menuText; font-family: "Segoe UI"; font-size: 23px; font-weight: 200; vertical-alignment: center; }
+        Text { x: 313px; y: 0px; width: 82px; height: 40px; text: "online"; color: Theme.menuText; font-family: "Segoe UI"; font-size: 23px; font-weight: 200; vertical-alignment: center; }
+    }
 
-        Rectangle {
-            x: 1452px;
-            y: 11px;
-            width: 112px;
-            height: 42px;
-            background: Theme.goBackground;
-            border-width: 1px;
-            border-color: Theme.border;
-        }
+    // ModernMenu secondary row: 20px high, uppercase submenu links.
+    Rectangle {
+        x: 0px; y: 76px; width: 1600px; height: 20px;
+        background: Theme.windowBackground;
 
-        Text {
-            x: 1452px;
-            y: 11px;
-            width: 112px;
-            height: 42px;
-            text: "Go!";
-            color: Theme.goColor;
-            font-size: 15px;
-            font-weight: 700;
-            horizontal-alignment: center;
-            vertical-alignment: center;
-        }
+        Text { x: 22px; y: 0px; width: 54px; height: 20px; text: "QUICK"; color: Theme.subMenuTextSelected; font-family: "Segoe UI"; font-size: 12px; font-weight: 700; letter-spacing: 0.5px; vertical-alignment: center; }
+        Text { x: 88px; y: 0px; width: 61px; height: 20px; text: "CAREER"; color: Theme.subMenuText; font-family: "Segoe UI"; font-size: 12px; font-weight: 400; letter-spacing: 0.5px; vertical-alignment: center; }
+        Text { x: 161px; y: 0px; width: 116px; height: 20px; text: "CHAMPIONSHIPS"; color: Theme.subMenuText; font-family: "Segoe UI"; font-size: 12px; font-weight: 400; letter-spacing: 0.5px; vertical-alignment: center; }
+
+        Rectangle { x: 22px; y: 18px; width: 42px; height: 2px; background: Theme.accent; }
+    }
+
+    // The content host remains intentionally empty in Stage 1.
+    Rectangle {
+        x: 0px; y: 96px; width: 1600px; height: 579px;
+        background: Theme.contentBackground;
+    }
+
+    // Bottom action strip and visual-only Go! placeholder.
+    Rectangle {
+        x: 0px; y: 675px; width: 1600px; height: 64px;
+        background: Theme.windowBackground;
+
+        Rectangle { x: 0px; y: 0px; width: 1600px; height: 1px; background: Theme.separator; }
+        Rectangle { x: 1460px; y: 11px; width: 104px; height: 42px; background: Theme.goBackground; border-width: 1px; border-color: Theme.border; }
+        Text { x: 1460px; y: 11px; width: 104px; height: 42px; text: "Go!"; color: Theme.goColor; font-family: "Segoe UI"; font-size: 14px; font-weight: 600; horizontal-alignment: center; vertical-alignment: center; }
     }
 }
