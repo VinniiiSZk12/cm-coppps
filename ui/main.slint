@@ -1,0 +1,266 @@
+import { Theme } from "theme.slint";
+
+export component AppWindow inherits Window {
+    title: "Content Manager";
+    width: 1600px;
+    height: 739px;
+    no-frame: true;
+    background: Theme.windowBackground;
+
+    // Header: primary categories on the left.
+    Rectangle {
+        x: 0px;
+        y: 0px;
+        width: 1600px;
+        height: 112px;
+        background: Theme.windowBackground;
+
+        Text {
+            x: 34px;
+            y: 13px;
+            width: 112px;
+            height: 43px;
+            text: "single";
+            color: Theme.textActive;
+            font-family: "Segoe UI Light";
+            font-size: 31px;
+            font-weight: 300;
+            vertical-alignment: center;
+        }
+
+        Text {
+            x: 154px;
+            y: 13px;
+            width: 157px;
+            height: 43px;
+            text: "challenges";
+            color: Theme.textNormal;
+            font-family: "Segoe UI Light";
+            font-size: 31px;
+            font-weight: 300;
+            vertical-alignment: center;
+        }
+
+        Text {
+            x: 320px;
+            y: 13px;
+            width: 72px;
+            height: 43px;
+            text: "live";
+            color: Theme.textNormal;
+            font-family: "Segoe UI Light";
+            font-size: 31px;
+            font-weight: 300;
+            vertical-alignment: center;
+        }
+
+        Text {
+            x: 405px;
+            y: 13px;
+            width: 103px;
+            height: 43px;
+            text: "online";
+            color: Theme.textNormal;
+            font-family: "Segoe UI Light";
+            font-size: 31px;
+            font-weight: 300;
+            vertical-alignment: center;
+        }
+
+        // Quick Drive sub-navigation.
+        Text {
+            x: 36px;
+            y: 72px;
+            width: 70px;
+            height: 22px;
+            text: "QUICK";
+            color: Theme.accent;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            vertical-alignment: center;
+        }
+
+        Text {
+            x: 119px;
+            y: 72px;
+            width: 75px;
+            height: 22px;
+            text: "CAREER";
+            color: Theme.textInactive;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            vertical-alignment: center;
+        }
+
+        Text {
+            x: 207px;
+            y: 72px;
+            width: 150px;
+            height: 22px;
+            text: "CHAMPIONSHIPS";
+            color: Theme.textInactive;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            vertical-alignment: center;
+        }
+
+        Rectangle {
+            x: 34px;
+            y: 105px;
+            width: 55px;
+            height: 2px;
+            background: Theme.accent;
+        }
+
+        // Main navigation on the upper-right side.
+        Text {
+            x: 690px;
+            y: 32px;
+            width: 65px;
+            height: 24px;
+            text: "DRIVE";
+            color: Theme.textActive;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+        }
+
+        Text {
+            x: 774px;
+            y: 32px;
+            width: 100px;
+            height: 24px;
+            text: "LAP TIMES";
+            color: Theme.textInactive;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+        }
+
+        Text {
+            x: 893px;
+            y: 32px;
+            width: 82px;
+            height: 24px;
+            text: "RESULTS";
+            color: Theme.textInactive;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+        }
+
+        Text {
+            x: 992px;
+            y: 32px;
+            width: 70px;
+            height: 24px;
+            text: "MEDIA";
+            color: Theme.textInactive;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+        }
+
+        Text {
+            x: 1078px;
+            y: 32px;
+            width: 82px;
+            height: 24px;
+            text: "CONTENT";
+            color: Theme.textInactive;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+        }
+
+        Text {
+            x: 1177px;
+            y: 32px;
+            width: 91px;
+            height: 24px;
+            text: "SETTINGS";
+            color: Theme.textInactive;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+        }
+
+        Text {
+            x: 1285px;
+            y: 32px;
+            width: 70px;
+            height: 24px;
+            text: "ABOUT";
+            color: Theme.textInactive;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+        }
+    }
+
+    // Empty Quick Drive workspace. Internal panels are intentionally deferred.
+    Rectangle {
+        x: 0px;
+        y: 112px;
+        width: 1600px;
+        height: 563px;
+        background: Theme.workspaceBackground;
+    }
+
+    // Bottom action strip with a visual-only Go button.
+    Rectangle {
+        x: 0px;
+        y: 675px;
+        width: 1600px;
+        height: 64px;
+        background: Theme.windowBackground;
+
+        Rectangle {
+            x: 0px;
+            y: 0px;
+            width: 1600px;
+            height: 1px;
+            background: Theme.borderSubtle;
+        }
+
+        Rectangle {
+            x: 1452px;
+            y: 11px;
+            width: 112px;
+            height: 42px;
+            background: Theme.goBackground;
+            border-width: 1px;
+            border-color: Theme.border;
+        }
+
+        Text {
+            x: 1452px;
+            y: 11px;
+            width: 112px;
+            height: 42px;
+            text: "Go!";
+            color: Theme.goColor;
+            font-size: 15px;
+            font-weight: 700;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+        }
+    }
+}
