@@ -25,8 +25,7 @@ jobs:
 
       - name: Copy complete source into main
         run: |
-          rsync -a --delete --exclude='.git' --exclude='.github/workflows/import-content-manager.yml' /tmp/actools/ ./
-          mkdir -p .github/workflows
+          rsync -a --exclude='.git' --exclude='.github/workflows/import-content-manager.yml' /tmp/actools/ ./
           test -f .github/workflows/import-content-manager.yml
 
       - name: Commit imported source
@@ -36,15 +35,13 @@ jobs:
           git add -A
           if ! git diff --cached --quiet; then
             git commit -m "Import official Content Manager source"
-            git push origin HEAD:main
           fi
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
 
       - name: Create Rust + Slint working branch
         run: |
           git fetch origin main
           git checkout -B rust-slint-launcher origin/main
-          if git ls-remote --exit-code --heads origin rust-slint-launcher >/dev/null 2>&1; then
-            git push origin rust-slint-launcher
-          else
-            git push origin rust-slint-launcher
-          fi
+          git push origin rust-slint-launcher --force-with-lease
