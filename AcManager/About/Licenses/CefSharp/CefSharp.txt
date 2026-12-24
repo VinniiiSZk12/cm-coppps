@@ -1,3 +1,0 @@
-url: https://github.com/cefsharp/CefSharp
-content: LICENSE
-sid: qzczta38
